@@ -1,0 +1,26 @@
+Column Name,Description
+Row ID,Unique row identifier
+Order ID,Unique order number
+Order Date,Date order was placed
+Ship Date,Date order was shipped
+Ship Mode,Shipping method
+Customer ID,Unique customer identifier
+Customer Name,Customer name
+Segment,Customer segment
+City,Customer city
+State,Customer state
+Country,Customer country
+Postal Code,Postal code
+Market,Market region
+Region,Sales region
+Product ID,Product identifier
+Category,Product category
+Sub-Category,Product sub-category
+Product Name,Product name
+Sales,Sales revenue
+Quantity,Quantity sold
+Discount,Discount applied
+Profit,Profit earned
+Shipping Cost,Shipping cost
+Order Priority,Priority level
+Order Year,Created during feature engineering
